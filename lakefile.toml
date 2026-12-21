@@ -1,0 +1,21 @@
+name = "erdos778_clique"
+version = "0.1.0"
+defaultTargets = ["Erdos778", "Challenge", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Erdos778"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

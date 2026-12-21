@@ -1,0 +1,26 @@
+schema_version: 1
+title: "Erdős Problem #778: Clique-Game Strategy Stealing and 3/4 Lower Density"
+authors:
+  - name: "Hong Haomiao"
+responsible_maintainers:
+  - name: "Hong Haomiao"
+    github: "dumbjack"
+ai_involvement: "AI-generated"
+summary: >
+  AI-generated Lean 4 formalization of the three clique-game theorems from
+  google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/778.lean):
+  clique_succ (n >= 2), clique_add_three (n >= 25), and clique_density (3/4 lower density),
+  following Malekshahian-Spiro (arXiv:2410.18304, Remark 8).
+source:
+  paper_title: "On a Clique-Building Game of Erdős"
+  authors:
+    - "A. Malekshahian"
+    - "S. Spiro"
+  arxiv: "2410.18304"
+  url: "https://arxiv.org/abs/2410.18304"
+  formal_conjectures_url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
+related_formalizations: []
+review:
+  reviewers:
+    - name: "Hong Haomiao"
+      github: "dumbjack"

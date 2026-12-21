@@ -1,0 +1,5 @@
+{"id":"B0","file":"Erdos778/Defs.lean","deps":[],"status":"proved"}
+{"id":"B1","file":"Erdos778/CardB1_GameEngine.lean","deps":["B0"],"status":"in_progress"}
+{"id":"B2","file":"Erdos778/CardB2_RamseyAndCliques.lean","deps":["B0"],"status":"in_progress"}
+{"id":"B3","file":"Erdos778/CardB3_CliqueSuccAndAddThree.lean","deps":["B1","B2"],"status":"in_progress"}
+{"id":"B4","file":"Erdos778/CardB4_Density.lean","deps":["B3"],"status":"in_progress"}
