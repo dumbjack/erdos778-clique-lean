@@ -4,12 +4,12 @@
 
 ## Formalized Theorems
 
-All three statements match `FormalConjectures/ErdosProblems/778.lean` verbatim (see `Challenge.lean`) and compile with **0 `sorry`** and standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All three statements match `FormalConjectures/ErdosProblems/778.lean` verbatim (see `Challenge.lean`, which intentionally uses `sorry` as the problem statement) and compile in `Solution.lean` with **0 `sorry`** and standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 1. `Erdos778.erdos_778.variants.clique_succ` (`n ≥ 2`):
-   If Alice wins the $(1,1)$ clique-building game on $K_n$, then Alice loses on both $K_{n+1}$ and $K_{n+2}$.
+   If Alice wins the $(1,1)$ clique-building game on $K_n$, then Alice cannot force a win on either $K_{n+1}$ or $K_{n+2}$ (a draw remains possible).
 2. `Erdos778.erdos_778.variants.clique_add_three` (`n ≥ 25`):
-   If Alice wins on $K_n$, then Alice loses on $K_{n+3}$.
+   If Alice wins on $K_n$, then Alice cannot force a win on $K_{n+3}$ (a draw remains possible).
    *Proof note:* Uses Malekshahian–Spiro's Remark 8, which avoids the computer-assisted $R(4,5)=25$ bound and instead relies only on the elementary Ramsey bound $R(3,4) \le 10 \le 25$ together with a sub-board + pairing strategy-stealing argument.
 3. `Erdos778.erdos_778.variants.clique_density`:
    $$\frac{3}{4} \le \underline{d}\bigl(\{n \in \mathbb{N} \mid \neg\,\mathrm{AliceWinsClique}(n)\}\bigr).$$
