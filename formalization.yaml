@@ -1,26 +1,86 @@
-schema_version: 1
-title: "Erdős Problem #778: Clique-Game Strategy Stealing and 3/4 Lower Density"
-authors:
-  - name: "Hong Haomiao"
-responsible_maintainers:
-  - name: "Hong Haomiao"
-    github: "dumbjack"
-ai_involvement: "AI-generated"
-summary: >
-  AI-generated Lean 4 formalization of the three clique-game theorems from
-  google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/778.lean):
-  clique_succ (n >= 2), clique_add_three (n >= 25), and clique_density (3/4 lower density),
-  following Malekshahian-Spiro (arXiv:2410.18304, Remark 8).
-source:
-  paper_title: "On a Clique-Building Game of Erdős"
+version: "v0.4"
+
+project:
+  name: "Erdős Problem #778: Clique-Game Strategy Stealing and 3/4 Lower Density"
+  description: >-
+    Unconditional Lean 4.36.0 formalization of three clique-game theorems from
+    google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/778.lean):
+    clique_succ (n ≥ 2), clique_add_three (n ≥ 25), and clique_density (3/4 lower
+    density of {n | ¬ AliceWinsClique n}), following Malekshahian–Spiro
+    (arXiv:2410.18304, Remark 8).
   authors:
-    - "A. Malekshahian"
-    - "S. Spiro"
-  arxiv: "2410.18304"
-  url: "https://arxiv.org/abs/2410.18304"
-  formal_conjectures_url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
-related_formalizations: []
+    - "洪浩淼 (Hong Haomiao)"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "洪浩淼 (Hong Haomiao)"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C57", "05C35", "91A43"]
+
+sources:
+  - title: "On a Clique-Building Game of Erdős"
+    authors:
+      - "A. Malekshahian"
+      - "S. Spiro"
+    id: "https://arxiv.org/abs/2410.18304"
+    type: "paper"
+    location: "https://arxiv.org/abs/2410.18304"
+    relationship: "formalizes"
+    note: "Formalizes the strategy-stealing and 3/4 lower density results (Remark 8) matching FormalConjectures/ErdosProblems/778.lean."
+    author_endorsement: "not-contacted"
+  - title: "Erdős Problem #778"
+    location: "https://www.erdosproblems.com/778"
+    type: "web post"
+    relationship: "background"
+    note: "Original Erdős clique-building game problem."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
+    relationship: "adapts"
+    note: "Matches the three solved clique-game theorem statements in FormalConjectures/ErdosProblems/778.lean."
+
+status:
+  scope: >-
+    Proves erdos_778.variants.clique_succ (n ≥ 2),
+    erdos_778.variants.clique_add_three (n ≥ 25), and
+    erdos_778.variants.clique_density (lowerDensity {n | ¬ AliceWinsClique n} ≥ 3/4)
+    using only standard Lean axioms. Does not settle the open main conjecture.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini"]
+      framework: "multi-agent Lean 4 Prove2Me blueprint workflow"
+      tool_setup: "AI-generated Lean 4.36.0 formalization verified with lake build, #print axioms, and Palomar Comparator."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) coordinated the automation workflow and serves as project maintainer. AI agents generated the Lean 4 proofs. Credit for the underlying mathematical arguments belongs to Malekshahian and Spiro. No independent human mathematical review is claimed."
+
+fidelity:
+  divergences: "None on the statement surface: Challenge.lean matches the exact theorem signatures of clique_succ, clique_add_three, and clique_density in FormalConjectures/ErdosProblems/778.lean."
+
 review:
+  status: "Machine-checked; no independent human mathematical review claimed"
   reviewers:
-    - name: "Hong Haomiao"
-      github: "dumbjack"
+    - "洪浩淼 (Hong Haomiao)"
+  notes: "Verified zero sorrys and strictly standard axioms [propext, Classical.choice, Quot.sound]."
+
+alignment:
+  namespace: "Erdos778"
+  statements:
+    - source: "Erdos778.erdos_778.variants.clique_succ"
+      lean: "Erdos778.erdos_778.variants.clique_succ"
+      module: "Solution"
+      status: "proved"
+    - source: "Erdos778.erdos_778.variants.clique_add_three"
+      lean: "Erdos778.erdos_778.variants.clique_add_three"
+      module: "Solution"
+      status: "proved"
+    - source: "Erdos778.erdos_778.variants.clique_density"
+      lean: "Erdos778.erdos_778.variants.clique_density"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: "Paul Erdős, A. Malekshahian, S. Spiro, Formal Conjectures authors, Lean and Mathlib contributors."

@@ -6,10 +6,11 @@
     "Erdos778.erdos_778.variants.clique_add_three",
     "Erdos778.erdos_778.variants.clique_density"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": true
 }
