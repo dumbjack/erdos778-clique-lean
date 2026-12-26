@@ -30,3 +30,7 @@ lake build Erdos778 Solution
 ```
 
 Tested on Lean `v4.36.0` (Mathlib4).
+
+## Related work
+
+[Palomar 2026-12-18-000124](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000124&version=1) already records proofs of these three clique-game statements. This repository provides an additional implementation and makes no priority claim.

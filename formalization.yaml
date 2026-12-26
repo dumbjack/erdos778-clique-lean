@@ -36,6 +36,9 @@ sources:
     note: "Original Erdős clique-building game problem."
 
 related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000124&version=1"
+    relationship: independent
+    note: "Prior registered proof of clique_succ, clique_add_three and clique_density, already linked by Formal Conjectures."
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
     relationship: "adapts"
     note: "Matches the three solved clique-game theorem statements in FormalConjectures/ErdosProblems/778.lean."
